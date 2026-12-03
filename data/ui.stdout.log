@@ -1,0 +1,12 @@
+
+  VITE v6.4.6  ready in 390 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+9:34:52 PM [vite] vite.config.ts changed, restarting server...
+9:34:52 PM [vite] (client) hmr update /src/dashboard.tsx, /src/styles.css
+9:34:52 PM [vite] server restarted.
+9:39:03 PM [vite] vite.config.ts changed, restarting server...
+9:39:03 PM [vite] server restarted.
+9:46:46 PM [vite] (client) hmr update /src/main.tsx, /src/styles.css
+9:46:46 PM [vite] (client) hmr update /src/workbench.tsx, /src/styles.css
+9:46:46 PM [vite] (client) hmr update /src/styles.css
