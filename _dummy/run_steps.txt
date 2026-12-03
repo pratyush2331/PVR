@@ -1,0 +1,21 @@
+Your PVR project is ready to run on the default ports.
+
+Open two separate PowerShell terminals.
+Terminal 1 — Backend (FastAPI, port 8000)
+cd "C:\Users\USER\OneDrive\Desktop\PVR\backend"
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+
+
+Backend:
+- API: http://127.0.0.1:8000
+- Swagger: http://127.0.0.1:8000/api/docs
+Terminal 2 — Frontend (React + Vite, port 5173)
+cd "C:\Users\USER\OneDrive\Desktop\PVR\frontend"
+npm.cmd run dev -- --port 5173
+
+
+Frontend:
+
+- http://127.0.0.1:5173
+
+Keep both terminals open while using your application. Press Ctrl + C in each terminal to stop the respective server.
